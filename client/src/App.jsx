@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 
-const API_URL = 'http://localhost:5001/api/inquiries';
+const API_URL =
+  import.meta.env.VITE_API_URL || 'http://localhost:5001/api/inquiries';
 
 export default function App() {
   const [inquiries, setInquiries] = useState([]);
